@@ -147,8 +147,8 @@ They are all independent of each other, and the style options are off by default
 \documentclass[
     textwidth=156mm, % width of the text block
     chapterskip=7mm, % space between chapter title and text
-    boxedsections,   % section numbers inside a coloured box
-    boxedcaptions,   % coloured square before caption labels
+    boxedsections,   % section numbers inside a colored box
+    boxedcaptions,   % colored square before caption labels
     thmtriangles,    % triangle markers in theorem headings
     pagenumberline,  % bold page number with a line to the page edge
 ]{unipd-thesis-modern}
@@ -171,7 +171,7 @@ The default is quite large (\texttt{27.5mm}), while a smaller value like \texttt
 
 \subsection{Boxed sections}
 
-With \texttt{boxedsections}, the section numbers are printed inside a coloured box.
+With \texttt{boxedsections}, the section numbers are printed inside a colored box.
 Unnumbered sections (\verb|\section*|) are not affected.
 Below, a section heading with the default style (left) and with the option (right):
 
@@ -187,7 +187,7 @@ Below, a section heading with the default style (left) and with the option (righ
 
 \subsection{Boxed captions}
 
-With \texttt{boxedcaptions}, a small coloured square is printed before the label of every caption: figures, tables, code listings and algorithms (also those of the \texttt{algorithm2e} package).
+With \texttt{boxedcaptions}, a small colored square is printed before the label of every caption: figures, tables, code listings and algorithms (also those of the \texttt{algorithm2e} package).
 Below, a caption with the default style (left) and with the option (right):
 
 \begin{center}
@@ -201,7 +201,7 @@ Below, a caption with the default style (left) and with the option (right):
 \end{center}
 You can see the effect on all the floating objects of this document, for instance Table~\ref{tab:pdfa}.
 
-The colours of the boxes are \texttt{boxedColor} (by default, the main colour of the template, see Section~\ref{sec:color}) and \texttt{boxedTextColor} (the number inside the section box, white by default).
+The colors of the boxes are \texttt{boxedColor} (by default, the main color of the template, see Section~\ref{sec:color}) and \texttt{boxedTextColor} (the number inside the section box, white by default).
 You can change them in the preamble, for instance with \verb|\colorlet{boxedColor}{orange}|.
 
 \subsection{Theorem markers}
@@ -224,13 +224,13 @@ Below, a proposition with its proof in the default style (left) and with the opt
     \end{tikzpicture}
 \end{center}
 
-The marker is applied to the \texttt{plain}, \texttt{definition} and \texttt{remark} theorem styles, and its colour is \texttt{thmMarkerColor}.
+The marker is applied to the \texttt{plain}, \texttt{definition} and \texttt{remark} theorem styles, and its color is \texttt{thmMarkerColor}.
 Note that the template already defines an \texttt{example} box (Section~\ref{sec:boxes}), so pick a different name for an \emph{example} theorem environment.
 
 \subsection{Page numbers}
 
-With \texttt{pagenumberline}, the page number is printed in bold and in colour, with a line below it that runs from the number to the outer edge of the paper, as in the footer of this page.
-The colour is \texttt{pageNumberColor}, and the thickness of the line and its distance from the number can be changed with
+With \texttt{pagenumberline}, the page number is printed in bold and in color, with a line below it that runs from the number to the outer edge of the paper, as in the footer of this page.
+The color is \texttt{pageNumberColor}, and the thickness of the line and its distance from the number can be changed with
 \begin{lstlisting}[language={[latex]TeX}]
 \setlength{\UPDpagelinewidth}{1.4pt}
 \setlength{\UPDpagelinesep}{2.5pt}
@@ -249,7 +249,7 @@ which you can change by redefining the color inside the \texttt{.cls} template:
 \definecolor{chapterColor}{RGB}{255, 187, 0}
 \end{lstlisting}
 
-The options described above define some additional colours, all of which can be changed in the preamble with \verb|\colorlet|:
+The options described above define some additional colors, all of which can be changed in the preamble with \verb|\colorlet|:
 \begin{itemize}
     \item \texttt{boxedColor} and \texttt{boxedTextColor}, for the boxes of \texttt{boxedsections} and \texttt{boxedcaptions};
     \item \texttt{thmMarkerColor}, for the triangles of \texttt{thmtriangles};

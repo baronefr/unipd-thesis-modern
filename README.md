@@ -111,17 +111,17 @@ They are all off by default and can be enabled independently:
 
 ```latex
 \documentclass[
-    boxedcaptions,  % coloured square before caption labels
-    boxedsections,  % section numbers inside a coloured box
+    boxedcaptions,  % colored square before caption labels
+    boxedsections,  % section numbers inside a colored box
     thmtriangles,   % triangle markers in theorem headings
     pagenumberline, % bold page number with a line to the page edge
 ]{unipd-thesis-modern}
 ```
 
-- `boxedcaptions` puts a small coloured square before the label of every caption (figures, tables, listings, algorithms). Captions from `algorithm2e` are supported as well.
-- `boxedsections` prints the section number inside a coloured box. Unnumbered sections (`\section*`) are not affected.
+- `boxedcaptions` puts a small colored square before the label of every caption (figures, tables, listings, algorithms). Captions from `algorithm2e` are supported as well.
+- `boxedsections` prints the section number inside a colored box. Unnumbered sections (`\section*`) are not affected.
 - `thmtriangles` adds a small triangle (▶) before the heading of theorem-like environments (proofs keep the standard end-of-proof square). The marker applies to the `plain`, `definition` and `remark` styles.
-- `pagenumberline` prints the page number in bold and in colour (`pageNumberColor`, defaults to `mainColor`), with a line below it that runs from the number to the outer edge of the paper. The thickness of the line and its distance from the number are the lengths `\UPDpagelinewidth` (1.4pt) and `\UPDpagelinesep` (2.5pt).
+- `pagenumberline` prints the page number in bold and in color (`pageNumberColor`, defaults to `mainColor`), with a line below it that runs from the number to the outer edge of the paper. The thickness of the line and its distance from the number are the lengths `\UPDpagelinewidth` (1.4pt) and `\UPDpagelinesep` (2.5pt).
 
 
 ## Technicalities
@@ -164,11 +164,11 @@ This template enforces **PDF/A-2b** compliance through the `pdfx` package.
 
 ### v1.4
 
-- Add options `boxedcaptions` and `boxedsections` for coloured caption squares and section number boxes
+- Add options `boxedcaptions` and `boxedsections` for colored caption squares and section number boxes
 - Add option `chapterskip` to set the space between chapter titles and text
 - Add option `phdcover` for the title page required by the PhD school
 - Add option `thmtriangles` for triangle markers in theorem headings
-- Add option `pagenumberline` for coloured page numbers with a line to the page edge
+- Add option `pagenumberline` for colored page numbers with a line to the page edge
 - Add option `oldlogo`, replacing the `\useoldlogo` command (still works)
 - Add option `textwidth`: margins are computed from the text width and a 10 mm gutter
 - Chapter headings follow the page margins and no longer need a second compilation to be placed correctly

@@ -36,8 +36,8 @@
 }
 \DeclareStringOption[english]{language}
 \DeclareStringOption[156mm]{textwidth} % width of the text block (margins are computed)
-\DeclareBoolOption[false]{boxedcaptions} % coloured square before caption labels
-\DeclareBoolOption[false]{boxedsections} % section numbers in a coloured box
+\DeclareBoolOption[false]{boxedcaptions} % colored square before caption labels
+\DeclareBoolOption[false]{boxedsections} % section numbers in a colored box
 \DeclareStringOption[27.5mm]{chapterskip} % space between chapter title and text
 \DeclareBoolOption[false]{phdcover} % title page following the PhD school facsimile
 \DeclareBoolOption[false]{thmtriangles} % triangle marker in theorem headings
@@ -116,7 +116,7 @@
     \colorlet{boxedColor}{mainColor}     % used by boxedcaptions & boxedsections
     \colorlet{boxedTextColor}{white}     % text inside the section number box
     \colorlet{thmMarkerColor}{black!70}  % triangles of the thmtriangles option
-    \colorlet{sealColor}{black!5}        % background seal of the covers (seal.pdf has no colour of its own)
+    \colorlet{sealColor}{black!5}        % background seal of the covers (seal.pdf has no color of its own)
     \colorlet{pageNumberColor}{black}    % page number of the pagenumberline option
     %   Bookkeeping: unipd color is {RGB}{155, 0, 20}
 
@@ -289,7 +289,7 @@
 % chapter style
 %% Horizontal positions are relative to the left text margin of the page
 %% (\UPDchapmargin), so they follow the geometry settings:
-%%   - the coloured box spans from the page edge to 0.5mm past the margin
+%%   - the colored box spans from the page edge to 0.5mm past the margin
 %%   - the chapter number ends 3mm before the margin
 %%   - the title starts 7mm after the margin and ends at the right text margin
 %% To change the vertical position, edit the y values (distance from the page top).
@@ -375,7 +375,7 @@
   \fi
 }
 
-% option boxedsections: section number inside a coloured box
+% option boxedsections: section number inside a colored box
 \ifunipd@boxedsections
   \titleformat{\section}
     {\normalfont\Large\bfseries}
@@ -388,7 +388,7 @@
 %  \titleformat{name=\section,numberless}{\normalfont\Large\bfseries}{}{0pt}{#1}
 \fi
 
-% option boxedcaptions: coloured square before caption labels
+% option boxedcaptions: colored square before caption labels
 \ifunipd@boxedcaptions
   \DeclareCaptionLabelFormat{boxed}{%
     {\color{boxedColor}\rule{0.73em}{0.73em}}\hspace*{0.67em}\bothIfFirst{#1}{~}#2}
@@ -423,7 +423,7 @@
 \makeatother
 
 % page number in the footer
-% With the pagenumberline option, the page number is bold and coloured, with a
+% With the pagenumberline option, the page number is bold and colored, with a
 % line below it that runs from the number to the outer edge of the paper.
 \makeatletter
 \newlength\UPDpagelinewidth  \setlength\UPDpagelinewidth{1.4pt} % thickness of the line
